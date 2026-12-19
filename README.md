@@ -18,10 +18,10 @@ func main() { sourav.Ship() }
 
 ### things i've shipped
 
+- 🎵 [**go_music**](https://github.com/SRV332003/go_music): YouTube music, right in your terminal. Search takes under 200ms. [Homebrew tap](https://github.com/SRV332003/homebrew-go_music) included.
 - 🔥 [**github roaster**](https://github.com/SRV332003/githubroaster): LLaMA roasts your GitHub profile. 6K devs showed up on day one to get roasted.
 - 🚓 [**lc police**](https://srv333-portfolio.vercel.app/projects/lc-police): went after cheaters in Indian competitive programming using LLaMA-3 and a homemade similarity model. 14.5K page views at launch, now retired.
 - 🎥 [**bingechat**](https://github.com/SRV332003/BingeChatBackend): talk to random strangers over video. Go + WebRTC.
-- 🎵 [**go_music**](https://github.com/SRV332003/go_music): YouTube music, right in your terminal. Search takes under 200ms. [Homebrew tap](https://github.com/SRV332003/homebrew-go_music) included.
 
 ### random facts
 
